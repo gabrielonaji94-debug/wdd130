@@ -51,9 +51,18 @@ div {
 }
 
 .columns-3 {
+<<<<<<< HEAD
     grid-column: span 3;}
+=======
+    grid-column: span 3;
+}
+>>>>>>> template/main
 
 .three {
     margin: .25rem;
     background-color: #abd;
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> template/main

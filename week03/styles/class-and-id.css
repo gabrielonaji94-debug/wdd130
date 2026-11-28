@@ -10,8 +10,11 @@ h1 {
     padding-bottom: 0;
 }
 
+<<<<<<< HEAD
 
 
+=======
+>>>>>>> template/main
 p {
     margin: 0;
 }
@@ -23,12 +26,20 @@ code {
 }
 
 /* Class examples - can be reused */
+<<<<<<< HEAD
 
+=======
+>>>>>>> template/main
 .box {
     margin: 20px 0;
     border: 1px solid rgb(0 0 0 / 10%);
     padding: 10px;
+<<<<<<< HEAD
     background-color: #ddd; /* this is shorthand for #dddddd */
+=======
+    background-color: #ddd;
+    /* this is shorthand for #dddddd */
+>>>>>>> template/main
 }
 
 .highlight {
@@ -53,6 +64,11 @@ code {
     background: linear-gradient(135deg, #000 0%, #999 100%);
     color: white;
     border-radius: 20px;
+<<<<<<< HEAD
     padding: 20px
 }
 
+=======
+    padding: 20px;
+}
+>>>>>>> template/main

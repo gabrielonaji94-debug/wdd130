@@ -51,7 +51,11 @@ h1 {
 }
 
 h2 {
+<<<<<<< HEAD
     color: Maroon;
+=======
+    color: maroon;
+>>>>>>> template/main
     font-size: 1.25rem;
 }
 
@@ -63,9 +67,16 @@ section {
     width: min(800px, 100%);
 }
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> template/main
 code {
     font-family: 'Courier New', Courier, monospace;
     font-size: smaller;
     padding: 0.5em;
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> template/main
