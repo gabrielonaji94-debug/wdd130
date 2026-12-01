@@ -4,6 +4,8 @@
     --accent1-colour: #264653;
     --accent2-colour: #e9c46a;
     --heading-colour: #f6e7d4;
+    --footer-bg-color: #100f0f;
+    --white: #e4e2e2db;
     --heading-font: 'Times New Roman', Times, serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
@@ -14,14 +16,39 @@
     box-sizing: border-box;
 }
 
+body {
+    font-family: var(--body-font);
+    color: var(--accent1-colour);
+}
+
+img {
+    width: 100%;
+}
+
 header {
+    display: grid;
+    grid-template-columns: 200px auto;
+    align-items: center;
     background-color: var(--primary-colour);
     color: var(--accent2-colour);
 }
 
-body {
-    font-family: var(--body-font);
-    color: var(--accent1-colour);
+nav {
+    display: flex;
+    justify-content: space-around;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 1rem;
+}
+
+nav a :hover {
+    background-color: var(--primary-colour);
+    color: var(--accent2-colour);
+
 }
 
 header,
@@ -52,6 +79,10 @@ article {
 .socialmedia img {
     width: 3rem;
     height: 3rem;
+}
+
+.socialmedia a :hover {
+    background-color: unset;
 }
 
 .hero {
@@ -87,4 +118,56 @@ article {
     float: right;
     width: 125px;
     margin: 0 0 0 1rem;
+}
+
+.histoty {
+    display: grid;
+    grid-template-columns: 1fr 200px 1fr;
+    gap: 2rem 1 rem;
+}
+
+.histoty h1 {
+    grid-column: 1 / -1;
+    /*text align: center;*/
+    justify-self: center;
+    margin-bottom: 1rem;
+}
+
+.adventures {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid: 2rem 1rem;
+}
+
+.adventures h2 {
+    grid-column: 1 / -1;
+    /*text align: center;*/
+    justify-self: center;
+}
+
+.adventures figure {
+    border: 2px solid var(--accent2-colour);
+    padding: .5rem;
+    background-color: azure;
+}
+
+.histoty {
+    display: grid;
+    grid-template-columns: 1fr 200px 1fr;
+    gap: 2rem 1rem;
+}
+
+.histoty h2 {
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-bottom: 1rem;
+
+}
+
+footer {
+    background-color: var(--primary-colour);
+    color: var(--white);
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    align-items: center;
 }
