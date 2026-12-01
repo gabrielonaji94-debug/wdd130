@@ -1,6 +1,5 @@
 :root {
     --primary-colour: #263126;
-    --secondary-colour: #f4a261;
     --accent1-colour: #264653;
     --accent2-colour: #e9c46a;
     --heading-colour: #f6e7d4;
@@ -46,7 +45,7 @@ nav a {
 
 nav a:hover {
     background-color: var(--primary-colour);
-    color: var(--secondary-colour);
+    color: var(--accent2-colour);
 
 }
 
