@@ -4,7 +4,6 @@
     --accent1-colour: #264653;
     --accent2-colour: #e9c46a;
     --heading-colour: #f6e7d4;
-    --footer-bg-color: #100f0f;
     --white: #fdf9f9db;
     --heading-font: 'Times New Roman', Times, serif;
     --body-font: Arial, Helvetica, sans-serif;
@@ -45,7 +44,7 @@ nav a {
     padding: 1rem;
 }
 
-nav a :hover {
+nav a:hover {
     background-color: var(--primary-colour);
     color: var(--accent2-colour);
 
@@ -149,12 +148,6 @@ article {
     border: 2px solid var(--accent2-colour);
     padding: .5rem;
     background-color: azure;
-}
-
-.histoty {
-    display: grid;
-    grid-template-columns: 1fr 200px 1fr;
-    gap: 2rem 1rem;
 }
 
 .histoty h2 {
