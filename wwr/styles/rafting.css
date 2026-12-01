@@ -135,7 +135,7 @@ article {
 .adventures {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    grid: 2rem 1rem;
+    gap: 2rem 1rem;
 }
 
 .adventures h2 {
