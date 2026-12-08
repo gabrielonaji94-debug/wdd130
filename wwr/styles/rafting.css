@@ -17,6 +17,10 @@
 body {
     font-family: var(--body-font);
     color: var(--accent1-colour);
+    background-color: #f6e7d4;
+    margin: 20px auto;
+    padding: 0 10px;
+    max-width: 900px;
 }
 
 img {
@@ -41,6 +45,8 @@ nav a {
     text-decoration: none;
     font-weight: bold;
     padding: 1rem;
+    display: block;
+    border: 1px solid #555;
 }
 
 nav a:hover {
@@ -72,6 +78,9 @@ article {
 
 .socialmedia a {
     text-decoration: none;
+    border: none;
+    background: none;
+    padding: 0 5px;
 }
 
 .socialmedia img {
@@ -154,6 +163,127 @@ article {
     justify-self: center;
     margin-bottom: 1rem;
 
+}
+
+.address {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.address h1 {
+    font-size: 1.5rem;
+    font-weight: normal;
+    margin: 0 0 5px;
+}
+
+.address p {
+    margin: 2px 0;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.map-form {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.map-form iframe {
+    flex: 1;
+    height: 250px;
+    border: 0;
+}
+
+.map-form form {
+    flex: 1;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.row label {
+    width: 70px;
+
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #555;
+    border-radius: 3px;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+legend {
+    padding: 0;
+    margin-bottom: 5px;
+}
+
+.newsletter {
+    margin: 8px 0;
+    font-size: 0.85rem;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    background-color: #eeeeee;
+    border: 1px solid #555;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--accent1-colour);
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.team {
+    background-color: var(--heading-colour);
+    border: 1px solid #555;
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.team h2 {
+    margin: 0 0 10px;
+}
+
+.profiles {
+    display: flex;
+    justify-content: space-around;
+}
+
+.profiles figure {
+    margin: 0;
+    width: 28%;
+}
+
+.profiles img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+figcaption {
+    font-size: 0.85rem;
+    margin-top: 5px;
 }
 
 footer {
